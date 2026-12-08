@@ -1,16 +1,16 @@
 {
   "jobs": {
-    "1bf5fc1d06ae16a2": {
-      "title": "Auxiliar de Retiro en Tienda",
-      "empresa": "Homecenter Sodimac Arica",
-      "fechas": "26/12/26 - 27/12/26",
-      "horas": "13:30 - 17:30"
-    },
     "0860873e895c14f1": {
       "title": "Auxiliar de Tienda",
       "empresa": "Homecenter Sodimac Arica",
       "fechas": "26/12/26 - 27/12/26",
       "horas": "14:30 - 21:00"
+    },
+    "1bf5fc1d06ae16a2": {
+      "title": "Auxiliar de Retiro en Tienda",
+      "empresa": "Homecenter Sodimac Arica",
+      "fechas": "26/12/26 - 27/12/26",
+      "horas": "13:30 - 17:30"
     },
     "d0b3999e12e2444e": {
       "title": "Auxiliar de Retiro en Tienda",

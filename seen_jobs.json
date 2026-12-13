@@ -6,11 +6,11 @@
       "fechas": "29/12/26 - 30/12/26",
       "horas": "13:00 - 20:00"
     },
-    "0860873e895c14f1": {
-      "title": "Auxiliar de Tienda",
+    "1bf5fc1d06ae16a2": {
+      "title": "Auxiliar de Retiro en Tienda",
       "empresa": "Homecenter Sodimac Arica",
       "fechas": "26/12/26 - 27/12/26",
-      "horas": "14:30 - 21:00"
+      "horas": "13:30 - 17:30"
     },
     "8a1c08eb6917bb46": {
       "title": "Vendedor",
@@ -18,11 +18,11 @@
       "fechas": "26/12/26 - 26/12/26",
       "horas": "13:00 - 20:00"
     },
-    "1bf5fc1d06ae16a2": {
-      "title": "Auxiliar de Retiro en Tienda",
+    "0860873e895c14f1": {
+      "title": "Auxiliar de Tienda",
       "empresa": "Homecenter Sodimac Arica",
       "fechas": "26/12/26 - 27/12/26",
-      "horas": "13:30 - 17:30"
+      "horas": "14:30 - 21:00"
     }
   }
 }

@@ -6,23 +6,23 @@
       "fechas": "10/01/27 - 10/01/27",
       "horas": "11:00 - 20:15"
     },
-    "1ad8679a43b6a4d5": {
-      "title": "Vendedor",
-      "empresa": "Coliseum Arica",
-      "fechas": "29/12/26 - 30/12/26",
-      "horas": "13:00 - 20:00"
-    },
-    "e333d75deeddef4b": {
-      "title": "Auxiliar de Retiro en Tienda",
+    "11e48b49ff073f7d": {
+      "title": "Auxiliar de Venta",
       "empresa": "Homecenter Sodimac Arica",
-      "fechas": "27/12/26 - 27/12/26",
-      "horas": "15:15 - 20:15"
+      "fechas": "31/12/26 - 31/12/26",
+      "horas": "10:00 - 15:00"
     },
-    "4bd806233518bc65": {
+    "4f3e4d5d8abf7502": {
       "title": "Auxiliar de Cajas",
       "empresa": "Homecenter Sodimac Arica",
-      "fechas": "27/12/26 - 27/12/26",
-      "horas": "15:15 - 20:15"
+      "fechas": "30/12/26 - 30/12/26",
+      "horas": "09:00 - 14:00"
+    },
+    "40a20322cc4f2977": {
+      "title": "Auxiliar de Cajas",
+      "empresa": "Homecenter Sodimac Arica",
+      "fechas": "30/12/26 - 30/12/26",
+      "horas": "15:45 - 20:45"
     }
   }
 }
